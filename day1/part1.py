@@ -8,7 +8,7 @@ def main():
     L = list(map(lambda x: int(x.strip()), input()))
     count = Counter(L)
     sorted_count = sorted(count.items(), key=lambda x: x[1], reverse=True)
-    # print(sorted_count[:10])
+    print(sorted_count[:10])
 
     ans = 1
     for n, _ in sorted_count[:3]:
